@@ -1,0 +1,238 @@
+﻿body {
+    display: flex;
+    flex-direction: column;
+    margin: 1px 20% 1px 20%;
+
+    #cajaArriba {
+        display: flex;
+        flex-direction: column;
+        flex: none;
+        box-sizing: border-box;
+        background-color: azure;
+        font-size: 18px;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid black;
+        border-radius: 4px;
+        height: 200px;
+        padding: 0px;
+    }
+
+    #ca01 {
+        display: flex;
+        font-size: 18px;
+        justify-content: center;
+        align-items: center;
+        height: 80%;
+        padding: 0px;
+        margin: 0px;
+    }
+
+    #ca02 {
+        display: flex;
+        width: 100%;
+    }
+
+    #btnSobreMi, #btnCarrera, #btnHobbies, #btnContacto {
+        background-color: azure;
+        padding: 10px;
+        font: bold 12px TimesNewRoman;
+        border-radius: 4px;
+        width: 25%;
+        border: none;
+    }
+
+        #btnSobreMi:hover, #btnCarrera:hover, #btnHobbies:hover, #btnContacto:hover {
+            cursor: pointer;
+            background-image: linear-gradient( to top, #D7E0E0, azure);
+        }
+
+        #btnSobreMi:active, #btnCarrera:active, #btnHobbies:active, #btnContacto:active {
+            background-image: linear-gradient( to top, #F5FCFC, #F5FCFC);
+        }
+
+    #cajaAbajo {
+        display: flex;
+        flex: none;
+        box-sizing: border-box;
+        background-color: #DFEDF2;
+        justify-content: center;
+        border: 1px solid black;
+        border-radius: 4px;
+        height: 400px;
+        max-height: 400px;
+        padding: 1% 2% 1% 2%;
+    }
+
+
+
+    #cSobreMi {
+        display: flex;
+        box-sizing: border-box;
+        height: 100%;
+        max-height: 100%;
+    }
+
+    #fPer {
+        display: flex;
+        height: 100%;
+        max-height: 100%;
+        border-radius: 10px;
+    }
+
+    #fTexto {
+        display: flex;
+        flex-direction: column;
+        padding: 1%;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+    #iCurriculum {
+        width: 600px;
+        height: 400px;
+    }
+
+    #cHobbies {
+        display: grid;
+        max-width: 100%;
+    }
+    /* 
+       Nunca olvides poner el maximo de ancho o altura, pues, si se ve bien
+       en un dispositivo, en otro no.
+        Sin el max-width, en el cel se ve horriblemente expandido
+        Tambien descubrimos que las fuentes no cargan en todos los dispositivos
+        En el cel, TimesNewRoman no fue cargado y fue reemplazado por Arial
+    */
+
+
+    #ch01 {
+        height: 30%;
+        font-size: 14px;
+    }
+
+    #ch02 {
+        display: flex;
+        box-sizing: border-box;
+        height: 70%;
+        max-height: 70%;
+    }
+
+    #ch02Izq {
+        display: flex;
+        flex-direction: column;
+        column-gap: 20px;
+        box-sizing: border-box;
+        max-height: 100%;
+        width: 50%;
+        overflow-y: scroll;
+    }
+
+        #ch02Izq img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+            #ch02Izq img:hover {
+                /* Comprobamos que funciona xddd*/
+                cursor: pointer;
+            }
+
+    #ch02Der {
+        display: grid;
+        grid-template-columns: 70% 30%;
+        grid-template-rows: 30% 30% 30% 30%;
+        box-sizing: border-box;
+        height: 120%;
+        max-height: 100%;
+        width: 50%;
+        max-width: 50%;
+        justify-content: flex-end;
+        overflow-y: scroll;
+        overflow-x: hidden;
+    }
+
+        #ch02Der div {
+            text-indent: 10px;
+            max-width: 100%;
+            letter-spacing: 2px;
+        }
+
+        #ch02Der img {
+            cursor: pointer;
+            height: 100%;
+            max-height: 100%;
+            border-radius: 5px;
+        }
+
+    #cContacto {
+        display: flex;
+        align-content: center;
+        height: 100%;
+        width: 100%;
+        padding: 0px;
+    }
+
+    #bNum, #bCor, #bFac, #bIns {
+        width: 24.45%;
+        height: 50%;
+        border-radius: 25px;
+        border: none;
+    }
+
+        #bNum:hover, #bCor:hover, #bFac:hover, #bIns:hover {
+            cursor: pointer;
+        }
+
+
+    #bNum {
+        background-image: url("../src/num.png");
+        background-size: cover;
+        background-position: center;
+    }
+
+    #bCor {
+        /* El unico que me salio gacho, tuve que ponerle fondo porque 
+            no quedaba bien xd, e incluso con fondo se ve medio feo */
+        background-color: #FEEDEE;
+        background-image: url("../src/cor.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center
+    }
+
+    #bFac {
+        background-image: url("../src/fac.png");
+        background-size: cover;
+        background-position: center;
+    }
+
+    #bIns {
+        background-image: url("../src/ins.png");
+        background-size: cover;
+        background-position: center;
+    }
+
+    #cCarrera, #cHobbies, #cContacto {
+        display: none;
+    }
+
+    #cajaFinal {
+        justify-content: center;
+        align-content: center;
+        text-align: center;
+        height: 50px;
+        background-color: black;
+        font: bold 10px TimesNewRoman;
+        color: white;
+    }
+}
